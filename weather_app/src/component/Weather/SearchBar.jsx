@@ -12,7 +12,7 @@ const SearchBar = ({setCity}) => {
 
   return (
     <div 
-        style={{marginTop:"40px"}}
+        style={{marginTop:"40px", marginLeft:"600px",padding:"10px"}}
         >
       <form onSubmit={handleSearch}>
         <label>Search City : </label>
